@@ -1,14 +1,9 @@
-//
-//  BrainNudgeApp.swift
-//  BrainNudge
-//
-//  Created by Tim Han on 2/24/26.
-//
-
 import SwiftUI
 
 @main
 struct BrainNudgeApp: App {
+    @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
+
     var body: some Scene {
         WindowGroup {
             ContentView()
